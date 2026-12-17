@@ -3,9 +3,12 @@ import requests
 from bs4 import BeautifulSoup
 from tavily import TavilyClient
 import os
+from pathlib import Path
 from dotenv import load_dotenv
 from rich import print
-load_dotenv()
+
+env_path = Path(__file__).resolve().parent / ".env"
+load_dotenv(dotenv_path=env_path, override=True)
 
 tavily = TavilyClient(api_key =os.getenv("TAVILY_API_KEY"))
 @tool
