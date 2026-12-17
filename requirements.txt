@@ -1,0 +1,16 @@
+
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+langchain-tavily
+langgraph
+google-genai
+tavily-python
+beautifulsoup4
+requests
+lxml
+python-dotenv
+pydantic
+aiohttp
+httpx
